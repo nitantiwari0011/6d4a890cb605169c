@@ -1,0 +1,13 @@
+Video URL:
+https://nitantiwari0011.github.io/player/?list=https://raw.githubusercontent.com/nitantiwari0011/6d4a890cb605169c/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://nitantiwari0011.github.io/player/?list=https://raw.githubusercontent.com/nitantiwari0011/6d4a890cb605169c/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/pB7qkMhy/Toonworld4all-Dr-Stone-S03-E22-1080p-x265-10bit-Blu-Ray-Multi-Audio-ESub-thumbnail.jpg
+
+Subtitles:
+  - eng (Signs): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/c82ce22fcd9f4662_eng_0.ass
+  - eng (Dialogue): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/2c67b19321312290_eng_1.ass
+  - eng (Subtitle 3): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/1a9e13e937bc4d1c_eng_2.ass
